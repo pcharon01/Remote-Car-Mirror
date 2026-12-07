@@ -3,6 +3,8 @@
  * Licensed under CERN-OHL-P <https://cern-ohl.web.cern.ch/>
 */
 
+$fn = 32;
+
 frame_width = 80;
 frame_thickness = 5;
 border_height = 5;
